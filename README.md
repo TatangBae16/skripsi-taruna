@@ -48,7 +48,7 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-Bobot model tidak disertakan di repositori karena ukurannya besar. Unduh dari (https://drive.google.com/file/d/1kks-0j9kLkUwbplLnv45YdaJiny7lBRY/view?usp=sharing), lalu letakkan isinya di folder `Model_Hoax_XLMR_narasi_bersih_seed99/` sejajar dengan `app.py`.
+Bobot model tidak disertakan di repositori karena ukurannya besar. Unduh dari [LINK_MODEL(https://drive.google.com/file/d/1kks-0j9kLkUwbplLnv45YdaJiny7lBRY/view?usp=sharing)] berikut, lalu letakkan isinya di folder `Model_Hoax_XLMR_narasi_bersih_seed99/` sejajar dengan `app.py`.
 
 ## Menjalankan
 
