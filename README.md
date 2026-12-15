@@ -41,14 +41,14 @@ Model yang dipakai adalah XLM-RoBERTa-base skenario narasi dengan _seed_ 99, yai
 Prasyarat: Python 3.10 atau lebih baru.
 
 ```bash
-git clone https://github.com/USERNAME/NAMA-REPO.git
+git clone https://github.com/TatangBae16/skripsi-taruna.git
 cd NAMA-REPO
 python -m venv .venv
 # Windows: .venv\Scripts\activate    macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Bobot model tidak disertakan di repositori karena ukurannya besar. Unduh dari [LINK_MODEL], lalu letakkan isinya di folder `Model_Hoax_XLMR_narasi_bersih_seed99/` sejajar dengan `app.py`.
+Bobot model tidak disertakan di repositori karena ukurannya besar. Unduh dari [[LINK_MODEL](https://drive.google.com/file/d/1kks-0j9kLkUwbplLnv45YdaJiny7lBRY/view?usp=sharing)], lalu letakkan isinya di folder `Model_Hoax_XLMR_narasi_bersih_seed99/` sejajar dengan `app.py`.
 
 ## Menjalankan
 
