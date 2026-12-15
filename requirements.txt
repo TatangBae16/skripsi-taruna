@@ -1,0 +1,7 @@
+streamlit==1.32.0
+torch
+transformers
+lime
+altair
+pandas
+numpy

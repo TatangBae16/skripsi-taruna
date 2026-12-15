@@ -1,0 +1,26 @@
+[theme]
+# 1. Warna Utama (Primary Color)
+# Digunakan untuk tombol utama (primary button), slider, warna loading spinner, 
+# dan aksen highlight saat teks dipilih.
+# Saya set ke Navy (Biru Dongker) agar terlihat profesional.
+primaryColor = "#4C4541"
+
+# 2. Warna Latar Belakang (Background Color)
+# Digunakan sebagai warna dasar halaman utama (sebelah kanan).
+# Saya set ke Putih Bersih agar teks berita dan metrik mudah dibaca.
+backgroundColor = "#FCF0DA"
+
+# 3. Warna Latar Belakang Sekunder (Secondary Background Color)
+# Digunakan untuk warna Sidebar (menu sebelah kiri), kotak expander, dan latar belakang tabel.
+# Saya set ke Cream/Krem Muda yang sangat soft agar kontras dengan Navy.
+secondaryBackgroundColor = "#AEAC78"
+
+# 4. Warna Teks (Text Color)
+# Digunakan untuk warna huruf/teks secara umum di seluruh aplikasi.
+# Saya set ke Abu-abu sangat gelap (hampir hitam) agar tidak terlalu tajam/menyilaukan.
+textColor = "#2B2B2B"
+
+# 5. Font (Jenis Huruf)
+# Pilihan yang tersedia: "sans serif", "serif", atau "monospace".
+# "sans serif" memberikan tampilan modern, bersih, dan rapi khas aplikasi web kekinian.
+font = "sans serif"
